@@ -1,1 +1,6 @@
-Sidebar
+- [Installation](Installation)
+- [User Guide](User-Guide)
+- [Configuration](Configuration)
+- [Templates](Templates)
+- [Development](Development)
+- [FAQ](FAQ)
