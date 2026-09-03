@@ -106,3 +106,36 @@ Requires **GitHub Copilot Chat** installed and signed in:
 ## Recent Commits
 
 Click any recent commit to **load its subject and body** into the form – the editor automatically parses type, scope, Gitmoji, and trailers.
+
+### Free‑form Text Mode
+
+You can switch between the structured **Form** mode and a **Free‑form Text** mode using the tabs at the top of the form.
+
+- In **Form** mode, you fill out individual fields (Type, Scope, Subject, etc.) and the message is assembled automatically.
+- In **Free‑form Text** mode, you write the entire commit message in a single large textarea. The editor attempts to parse it into the corresponding form fields, and the preview updates in real time.
+
+Lines starting with `#` are ignored as comments. The first line is treated as the subject, and the rest as the body. Validation rules (length, trailing period, capitalisation, imperative mood) are applied to the first line.
+
+### Git Editor Mode (COMMIT_EDITMSG)
+
+This mode opens a full VS Code editor for writing your commit message, similar to `git commit` from the terminal.
+
+- **Opening**: Use the Command Palette (`Git Commit Message Editor: Open as Git Editor (COMMIT_EDITMSG)`) or set `scmTitleCommand` to `"openAsGitEditor"` to replace the SCM icon.
+- **Features**:
+  - Full VS Code editing capabilities (syntax highlighting, autocomplete, extensions).
+  - 50/72 rulers are automatically configured.
+  - Lines starting with `#` are treated as comments and ignored.
+  - The message is automatically applied to the Source Control input box when you save (`Ctrl+S`).
+- **Configuration**: Disable auto‑apply by setting `autoApplyGitEditor` to `false`.
+
+### Advanced Issue References
+
+In fields like `Closes`, `Resolves`, `Refs`, and `See also`, you can use GitHub's autolinked reference formats:
+
+- `#123` – issue in the same repository
+- `GH-123` – alternative prefix
+- `owner/repo#123` – issue in another repository
+
+You can also combine multiple issues with different keywords in one field:
+
+Supported keywords: `close`, `closes`, `closed`, `fix`, `fixes`, `fixed`, `resolve`, `resolves`, `resolved`.

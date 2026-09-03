@@ -4,20 +4,27 @@
 
 All settings are under `gitCommitMessageEditor` in VS Code's Settings (`Ctrl+,`).
 
-| Setting                  | Default | Description                                     |
-| ------------------------ | ------- | ----------------------------------------------- |
-| `types`                  | `[]`    | Allowed values for the Type field               |
-| `scopes`                 | `[]`    | Saved scopes (auto-added when you click "Save") |
-| `autoFillSignedOffBy`    | `false` | Auto-fill from `git config`                     |
-| `autoGitmoji`            | `true`  | Auto-select emoji matching the Type             |
-| `detectIssueFromBranch`  | `true`  | Detect issue numbers from branch names          |
-| `maxSubjectLength`       | `72`    | Maximum subject length                          |
-| `maxLineLength`          | `100`   | Maximum line length in body                     |
-| `rememberFrequentValues` | `true`  | Show frequent values as clickable chips         |
-| `showRecentCommits`      | `true`  | Show recent commits in the preview pane         |
-| `recentCommitsMaxItems`  | `12`    | Maximum recent commits to display               |
-| `emojiPrefix`            | `false` | Prefix message with Gitmoji by default          |
-| `keepAfterSave`          | `true`  | Keep editor tab open after Insert               |
+| Setting                  | Default  | Description                                         |
+| ------------------------ | -------- | --------------------------------------------------- |
+| `types`                  | `[]`     | Allowed values for the Type field                   |
+| `scopes`                 | `[]`     | Saved scopes                                        |
+| `autoFillSignedOffBy`    | `false`  | Auto-fill from `git config`                         |
+| `autoGitmoji`            | `false`  | Auto-select emoji matching the Type                 |
+| `enableStatusBar`        | `false`  | Show status in VS Code status bar                   |
+| `detectIssueFromBranch`  | `true`   | Detect issue numbers from branch names              |
+| `maxSubjectLength`       | `72`     | Maximum subject length                              |
+| `maxLineLength`          | `100`    | Maximum line length in body                         |
+| `rememberFrequentValues` | `true`   | Show frequent values as chips (deprecated)          |
+| `rememberFrequentTypes`  | `true`   | Show frequent Type values as chips                  |
+| `rememberFrequentScopes` | `true`   | Show frequent Scope values as chips                 |
+| `showRecentCommits`      | `true`   | Show recent commits in the preview pane             |
+| `recentCommitsMaxItems`  | `12`     | Maximum recent commits to display                   |
+| `emojiPrefix`            | `false`  | Prefix message with Gitmoji by default              |
+| `keepAfterSave`          | `true`   | Keep editor tab open after Insert                   |
+| `autoApplyGitEditor`     | `true`   | Auto-apply message to SCM on Git Editor save        |
+| `defaultEditorMode`      | `"form"` | Default editor mode (`"form"` or `"freeform"`)      |
+| `scmTitleCommand`        | `"open"` | SCM title command (`"open"` or `"openAsGitEditor"`) |
+| `language`               | `"auto"` | UI language (`"auto"`, `"en"`, `"fa"`)              |
 
 ## Repo Config File
 

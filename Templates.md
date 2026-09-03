@@ -34,7 +34,7 @@ Open via **⚙ Template** (under "More") to:
 ```json
 {
   "$schema": "./schemas/v1-template.schema.json",
-  "configVersion": "1",
+  "version": "1",
   "name": "My Template",
   "template": ["{type}{scope}{subject}", "", "{body}", "", "{closes}"],
   "tokens": [
@@ -94,3 +94,9 @@ Open via **⚙ Template** (under "More") to:
 | `issueList`     | Adds `#` to each issue number                          |
 | `perLine`       | Applies prefix/suffix to each line separately          |
 | `options`       | List of options (enum only)                            |
+
+### Free‑form Text and Templates
+
+When in Free‑form Text mode, the template structure is ignored – the message is taken verbatim from the textarea. However, you can still switch back to Form mode at any time, and the form will be populated by parsing the free‑form text.
+
+The template is still used to generate the message in Form mode and for features like Insert, Copy, and Git Template.

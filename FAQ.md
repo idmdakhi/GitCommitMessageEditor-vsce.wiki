@@ -91,6 +91,30 @@ Reverts the Source Control input box to the value it had before the last Insert.
 
 Writes the current message to `.gitmessage` and runs `git config commit.template .gitmessage`, making it available for `git commit` from the terminal.
 
+### What is Free‑form Text mode?
+
+It's a mode where you write the entire commit message in a single large textarea instead of using the structured form. You can switch between Form and Free‑form using the tabs.
+
+### How do I open the Git Editor mode?
+
+Use the Command Palette (`Git Commit Message Editor: Open as Git Editor (COMMIT_EDITMSG)`) or set `scmTitleCommand` to `"openAsGitEditor"` to make it the default SCM action.
+
+### Why is my Git Editor document read‑only?
+
+This was fixed in version 1.7.0 by using a proper `FileSystemProvider`. If you're still experiencing issues, make sure you're using the latest version.
+
+### How do I change the UI language?
+
+Set `gitCommitMessageEditor.language` to `"en"`, `"fa"`, or `"auto"` (to follow VS Code's display language).
+
+### What are the frequent type/scope chips?
+
+These are clickable chips that appear above the Type and Scope fields, showing the most commonly used values from your recent commit history (last 50 commits). They are enabled by default but can be disabled via `rememberFrequentTypes` and `rememberFrequentScopes`.
+
+### Can I use multiple keywords in a single issue field?
+
+Yes! For example, you can write `Resolves #10, resolves #123, resolves octo-org/octo-repo#100` in the Resolves field. The editor will preserve each keyword and format the issues correctly.
+
 ---
 
 That's the complete wiki content. You can add these pages to your repository's wiki by:
